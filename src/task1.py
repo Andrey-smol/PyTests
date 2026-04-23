@@ -32,7 +32,8 @@ def solve(phrases: list):
     result = [] # список палиндромов
     for phrase in phrases: # пройдите циклом по всем фразам
         str_ = phrase.replace(" ", "") # сохраните фразу без пробелов
-        value = list(str)[::-1]
+        value = list(str_)[::-1]
+        print(value)
         if str_ == "".join(value): # сравните фразу с ней же, развернутой наоборот (через [::-1])
             result.append(phrase)
     return result
